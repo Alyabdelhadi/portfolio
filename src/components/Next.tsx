@@ -1,7 +1,5 @@
 import { useEffect, useRef, useState } from "react";
-import { useInView } from "motion/react";
 import { Reveal } from "./Reveal";
-import { Typewriter } from "./Typewriter";
 import { useLit } from "./useLit";
 
 /** The address is joined in the browser after load, so it never appears in the HTML that scrapers read. */
@@ -15,8 +13,6 @@ export function Next() {
   const mailto = useMailto();
   const ref = useRef<HTMLElement>(null);
   const lit = useLit(ref, "0px 0px -8% 0px");
-  const lede = useRef<HTMLParagraphElement>(null);
-  const seen = useInView(lede, { once: true, margin: "0px 0px -15% 0px" });
   return (
     <section className="section next" id="contact" aria-labelledby="next-title">
       <div className="wrap">
@@ -25,13 +21,24 @@ export function Next() {
           <Reveal as="span" className="line">What's the</Reveal>
           <Reveal as="span" className="line" delay={0.1}>next problem?</Reveal>
         </h2>
-        <p className="next__lede" ref={lede}>
-          <span className="sr-only">Have something that needs to be built?</span>
-          <Typewriter text="Have something that needs to be built?" start={seen} delay={0.4} speed={40} />
-        </p>
-        <Reveal delay={0.3}>
-          <a className="btn btn--fill" href={mailto === "#contact" ? mailto : `${mailto}?subject=The%20next%20problem`}>Let's build it</a>
-        </Reveal>
+        <div className="doors">
+          <Reveal className="door">
+            <p className="mono door__label">Hiring for a role?</p>
+            <p className="door__text">Senior mobile and full-stack developer: Kotlin, Flutter, ASP.NET, Angular and Laravel, from architecture to store release.</p>
+            <div className="door__actions">
+              <a className="btn btn--fill btn--sm" href="/Ali_Abdelhadi_CV.pdf" target="_blank" rel="noopener">Download CV</a>
+              <a className="btn btn--sm" href={mailto === "#contact" ? mailto : `${mailto}?subject=A%20role%20for%20you`}>Email me</a>
+            </div>
+          </Reveal>
+          <Reveal className="door" delay={0.1}>
+            <p className="mono door__label">Have a project?</p>
+            <p className="door__text">I take on a few select projects alongside my role: mobile apps, websites, business systems and payment integrations.</p>
+            <div className="door__actions">
+              <a className="btn btn--fill btn--sm" href="https://wa.me/96176618326?text=Hi%20Ali%2C%20I%20have%20something%20that%20needs%20to%20be%20built." target="_blank" rel="noopener">WhatsApp</a>
+              <a className="btn btn--sm" href="https://www.upwork.com/freelancers/~01d5c9aedd93a8436a" target="_blank" rel="noopener">Upwork</a>
+            </div>
+          </Reveal>
+        </div>
         <address ref={ref} className={`contact mono${lit ? " is-on" : ""}`}>
           <i className="node" />
           <a href={mailto}>Email me</a>
@@ -54,7 +61,7 @@ export function Next() {
           <a href="/services/web-development">Web &amp; .NET development</a>
           <a href="/services/ai-automation">AI &amp; automation</a>
         </nav>
-        <p className="mono colophon">© {new Date().getFullYear()} Ali Abdelhadi · Freelance software developer in Beirut, Lebanon</p>
+        <p className="mono colophon">© {new Date().getFullYear()} Ali Abdelhadi · Senior software developer in Beirut, Lebanon</p>
       </div>
     </section>
   );

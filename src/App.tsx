@@ -4,7 +4,7 @@ import { Intro } from "./components/Intro";
 import { Spine } from "./components/Spine";
 import { Idea } from "./components/Idea";
 import { Problem } from "./components/Problem";
-import { Archive } from "./components/Archive";
+import { Archive, Shelf } from "./components/Archive";
 import { Systems } from "./components/Systems";
 import { Process } from "./components/Process";
 import { Stack } from "./components/Stack";
@@ -12,7 +12,7 @@ import { About } from "./components/About";
 import { Next } from "./components/Next";
 import { Reveal } from "./components/Reveal";
 import { WhatsApp } from "./components/WhatsApp";
-import { problems } from "./data/catalog";
+import { problems, FEATURED } from "./data/catalog";
 
 export default function App() {
   const story = useRef<HTMLDivElement>(null);
@@ -30,7 +30,8 @@ export default function App() {
             <div className="wrap">
               <Reveal as="h2" className="section__title" id="work-title">Problems I've solved</Reveal>
             </div>
-            {problems.map((p, i) => <Problem key={p.id} project={p} index={i + 1} />)}
+            {problems.slice(0, FEATURED).map((p, i) => <Problem key={p.id} project={p} index={i + 1} />)}
+            <Shelf projects={problems.slice(FEATURED)} />
             <Archive />
           </section>
           <Systems />

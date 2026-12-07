@@ -1,7 +1,37 @@
 import { useRef } from "react";
 import { motion, useReducedMotion } from "motion/react";
-import { more } from "../data/catalog";
+import { more, type Project } from "../data/catalog";
 import { useLit } from "./useLit";
+
+/** The non-featured projects as cards: one picture, name, credit, link. */
+export function Shelf({ projects }: { projects: Project[] }) {
+  return (
+    <div className="wrap shelf">
+      <h3 className="archive__title">More shipped work</h3>
+      <ul className="shelf__grid">
+        {projects.map((p) => {
+          const body = (
+            <>
+              <div className={`shelf__pic${p.images ? " shelf__pic--app" : ""}`}>
+                {p.images
+                  ? p.images.map((src) => <img key={src} src={src} alt="" loading="lazy" decoding="async" width={640} height={1385} />)
+                  : p.image && <img src={p.image.replace(/\.webp$/, "-640.webp")} alt="" loading="lazy" decoding="async" width={640} height={400} />}
+              </div>
+              <p className="mono shelf__cat">{p.category}</p>
+              <h4 className="shelf__name">{p.name} <span>{p.kind}</span></h4>
+              <p className="mono shelf__meta">{p.at ? `Built at ${p.at}` : " "}{p.link && <span aria-hidden="true">View ↗</span>}</p>
+            </>
+          );
+          return (
+            <li key={p.id} id={p.id}>
+              {p.link ? <a className="shelf__card" href={p.link} target="_blank" rel="noopener">{body}</a> : <div className="shelf__card">{body}</div>}
+            </li>
+          );
+        })}
+      </ul>
+    </div>
+  );
+}
 
 export function Archive() {
   const ref = useRef<HTMLDivElement>(null);

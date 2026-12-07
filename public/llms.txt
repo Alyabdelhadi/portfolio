@@ -1,8 +1,9 @@
 # Ali Abdelhadi
 
-> Freelance Senior Software Developer (Mobile & Full-Stack) based in Beirut, Lebanon. 4+ years building production-grade mobile and web applications from architecture through release: mobile apps, web platforms, backend systems, payments, real-time systems, AI integrations and automation.
+> Senior Software Developer (Mobile & Full-Stack) at Nascode, based in Beirut, Lebanon. 4+ years building production-grade mobile and web applications from architecture through release: mobile apps, web platforms, backend systems, payments, real-time systems, AI integrations and automation. Open to senior roles and to select freelance projects.
 
-- Stack: Flutter, Kotlin/Jetpack Compose, Angular, ASP.NET/.NET Core, Laravel, MSSQL/MySQL/PostgreSQL, Stripe/Areeba/Monty payments, SignalR, n8n, AI APIs
+- Experience: Senior Software Developer at Nascode (2023–present); Software Developer at Gtonics (2022–2023)
+- Stack: Flutter, Kotlin/Jetpack Compose, Ionic, Angular, React, C#, ASP.NET/.NET Core, VB.NET, Laravel/PHP, MSSQL/MySQL/PostgreSQL, Stripe/Areeba/Monty payments, SignalR, n8n, AI APIs
 - Education: Bachelor's in Computer Science, Lebanese International University (2021)
 - Languages: English, Arabic, French
 - Contact: WhatsApp +961 76 618 326
@@ -14,7 +15,7 @@
 - [Web & backend development](https://aliabedelhadi.com/services/web-development): ASP.NET/.NET Core, Angular and Laravel platforms, e-commerce, dashboards, CRMs, real-time systems
 - [AI integration & workflow automation](https://aliabedelhadi.com/services/ai-automation): AI APIs and n8n workflows connected to existing business systems
 
-Available for freelance projects in Lebanon and remotely. Contact via WhatsApp +961 76 618 326 or the portfolio site.
+Takes on select freelance projects in Lebanon and remotely alongside a full-time role. Contact via WhatsApp +961 76 618 326 or the portfolio site.
 
 ## Portfolio
 
@@ -26,18 +27,19 @@ Available for freelance projects in Lebanon and remotely. Contact via WhatsApp +
 
 ## Selected projects
 
-- [CCCL](https://www.cccl.org.lb/): donation platform with one-time and recurring giving, payment providers and transaction workflows (.NET, Angular, Stripe, Areeba, Monty, SQL)
+- [CCCL](https://www.cccl.org.lb/): donation platform with one-time and recurring giving, payment providers and transaction workflows (ASP.NET Web API, Angular, Stripe, Areeba, Monty, SQL)
 - [MedVault](https://play.google.com/store/apps/details?id=com.gtonics.medvault): healthcare app connecting patients with clinics to view and track lab results securely (Flutter, iOS + Android)
 - [Unipak The Shop](https://www.unipaktheshop.com/): complete e-commerce store for a packaging manufacturer: catalog, cart, checkout, orders, API and database
+- [Daftro](https://daftro.com/): online accounting software for businesses and freelancers: invoices, bills, bank reconciliation, VAT and reports in Arabic, French and English (React, .NET, PostgreSQL, Flutter mobile app)
 - [YMP](https://www.ymplebanon.com/): real-time voting system (ASP.NET, SignalR) that handled up to 2M requests and 30,000 votes on election day
 - [GS1 Lebanon](https://www.gs1lebanon.org/): ASP.NET system replacing a manual process for issuing barcodes, invoices and certificates
-- [Mohamad Elhabib Real Estate](https://alhabib.37-187-35-120.plesk.page/): property listings with business logic, calculators and lead integrations
+- [Mohamad Elhabib Real Estate](https://alhabib.37-187-35-120.plesk.page/): property listings with business logic, calculators and lead integrations (ASP.NET Core, Razor Pages)
 
 ## Other work
 
 - [AiPoker](https://ai9poker.com/install): real-time mobile game (Flutter)
 - THD (dress rental), Piscover (places guide), Yerker (music streaming): Android apps
-- Nascode App, Linkled (social): Flutter apps
-- This Is Lebanon (news), CarryOn (services, Ionic): mobile apps
+- Nascode App: Flutter app
+- This Is Lebanon (news, Flutter), CarryOn (community delivery, Flutter + Laravel), Linkled (lighting marketplace, Flutter): mobile apps
 - [Vernate Group](https://www.vernategroup.com/), [Swah Design](https://swah.51-77-214-141.plesk.page/): websites
 - Custom dashboard, CMS, CRM and the YallaPlay reservation system: private web systems, links available upon request
