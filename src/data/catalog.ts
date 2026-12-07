@@ -109,7 +109,7 @@ export const problems: Project[] = [
     images: ["/img/thisislebanon-1.webp", "/img/thisislebanon-2.webp", "/img/thisislebanon-3.webp"], imageAlt: "This Is Lebanon app screens", link: "https://play.google.com/store/apps/details?id=com.herelebanon.gtonics.mobile",
   },
   {
-    id: "linkled", category: "Marketplace", at: "Nascode",
+    id: "linkled", category: "Marketplace",
     question: "How do you put a whole lighting catalog and its suppliers in one app?",
     name: "Linkled", kind: "Lighting marketplace app",
     description: "A Flutter app for the lighting trade: products browsed by category and brand, product pages with supplier details, and chat between buyers and sellers.",
