@@ -9,7 +9,7 @@ const services = [
   {
     slug: "flutter-app-development",
     name: "Flutter & Mobile App Development",
-    title: "Flutter & Mobile App Developer in Beirut, Lebanon — Ali Abdelhadi",
+    title: "Flutter & Mobile App Developer in Beirut | Ali Abdelhadi",
     description: "Freelance Flutter and Kotlin developer in Beirut. iOS and Android apps from one codebase, built from architecture through store release.",
     h1: "Flutter & mobile app development",
     lede: "iOS and Android apps from a single Flutter codebase, or native Android with Kotlin and Jetpack Compose, taken from architecture to the store.",
@@ -37,7 +37,7 @@ const services = [
   {
     slug: "payment-integration",
     name: "Payment Gateway Integration",
-    title: "Payment Integration Developer (Stripe, Areeba, Monty) in Lebanon — Ali Abdelhadi",
+    title: "Stripe & Areeba Payment Integration, Lebanon | Ali Abdelhadi",
     description: "Freelance developer for Stripe, Areeba and Monty payment integration in Lebanon. One-time and recurring payments, webhooks and reliable transaction flows.",
     h1: "Payment gateway integration",
     lede: "Stripe, Areeba and Monty integrated into your website or app, with one-time and recurring payments, webhooks and transaction records you can trust.",
@@ -63,7 +63,7 @@ const services = [
   {
     slug: "web-development",
     name: "Web & Backend Development",
-    title: "Web & .NET Developer in Beirut, Lebanon (ASP.NET, Angular) — Ali Abdelhadi",
+    title: "ASP.NET & Angular Web Developer, Beirut | Ali Abdelhadi",
     description: "Freelance web developer in Beirut. ASP.NET, .NET Core, Angular and Laravel systems: e-commerce, dashboards, CRMs and real-time platforms.",
     h1: "Web & backend development",
     lede: "Business systems, platforms and stores built with .NET, Angular and Laravel, designed around the process they replace and the data behind them.",
@@ -91,7 +91,7 @@ const services = [
   {
     slug: "ai-automation",
     name: "AI Integration & Workflow Automation",
-    title: "AI Integration & n8n Automation Developer in Lebanon — Ali Abdelhadi",
+    title: "AI & n8n Automation Developer, Lebanon | Ali Abdelhadi",
     description: "Freelance developer for AI integrations and n8n workflow automation in Lebanon. Connect AI APIs to your systems and automate repetitive business work.",
     h1: "AI integration & workflow automation",
     lede: "AI APIs and n8n workflows connected to the systems you already use, so repetitive work runs on its own and your data does more.",

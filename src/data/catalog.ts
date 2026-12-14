@@ -162,3 +162,6 @@ export const stack: { group: string; items: string[] }[] = [
   { group: "Architecture", items: ["MVVM", "Clean Architecture", "REST APIs"] },
   { group: "Delivery", items: ["Git", "GitHub Actions", "CI/CD pipelines", "Docker"] },
 ];
+
+/** srcset for a 640px-wide screenshot plus its 320px copy (name-320.webp, or name-640 -> name-320). */
+export const srcSet640 = (src: string) => `${src.replace(/(-640)?\.webp$/, "-320.webp")} 320w, ${src} 640w`;

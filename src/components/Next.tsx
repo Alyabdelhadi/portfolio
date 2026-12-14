@@ -1,16 +1,14 @@
-import { useEffect, useRef, useState } from "react";
+import { useRef, type MouseEvent } from "react";
 import { Reveal } from "./Reveal";
 import { useLit } from "./useLit";
 
-/** The address is joined in the browser after load, so it never appears in the HTML that scrapers read. */
-function useMailto() {
-  const [href, setHref] = useState("#contact");
-  useEffect(() => setHref(`mailto:${["Aliabdelhadi64", "gmail.com"].join("@")}`), []);
-  return href;
-}
+/** The address is assembled only on click, so it never appears in the page source or rendered DOM. */
+const emailMe = (subject = "") => (e: MouseEvent) => {
+  e.preventDefault();
+  location.href = `mailto:${["Aliabdelhadi64", "gmail.com"].join("@")}${subject}`;
+};
 
 export function Next() {
-  const mailto = useMailto();
   const ref = useRef<HTMLElement>(null);
   const lit = useLit(ref, "0px 0px -8% 0px");
   return (
@@ -27,7 +25,7 @@ export function Next() {
             <p className="door__text">Senior mobile and full-stack developer: Kotlin, Flutter, ASP.NET, Angular and Laravel, from architecture to store release.</p>
             <div className="door__actions">
               <a className="btn btn--fill btn--sm" href="/Ali_Abdelhadi_CV.pdf" target="_blank" rel="noopener">Download CV</a>
-              <a className="btn btn--sm" href={mailto === "#contact" ? mailto : `${mailto}?subject=A%20role%20for%20you`}>Email me</a>
+              <a className="btn btn--sm" href="#contact" onClick={emailMe("?subject=A%20role%20for%20you")}>Email me</a>
             </div>
           </Reveal>
           <Reveal className="door" delay={0.1}>
@@ -41,7 +39,7 @@ export function Next() {
         </div>
         <address ref={ref} className={`contact mono${lit ? " is-on" : ""}`}>
           <i className="node" />
-          <a href={mailto}>Email me</a>
+          <a href="#contact" onClick={emailMe()}>Email me</a>
           <a href="tel:+96176618326">+961 76 618326</a>
           <span>Beirut, Lebanon</span>
           <span className="social">

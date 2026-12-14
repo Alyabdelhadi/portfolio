@@ -3,16 +3,17 @@
   <head>
     <meta charset="UTF-8" />
     <!-- Google Analytics (property: Ali Abdelhadi Portfolio) -->
-    <script async src="https://www.googletagmanager.com/gtag/js?id=G-6Q155F66F8"></script>
+    <!-- gtag.js is fetched after the page loads so it never competes with first paint. -->
     <script>
+      addEventListener("load", function () { var s = document.createElement("script"); s.async = true; s.src = "/gtag.js"; document.head.appendChild(s); });
       window.dataLayer = window.dataLayer || [];
       function gtag(){dataLayer.push(arguments);}
       gtag('js', new Date());
       gtag('config', 'G-6Q155F66F8');
     </script>
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-    <title>Ali Abdelhadi — Senior Software Developer, Mobile &amp; Full-Stack · Beirut</title>
-    <meta name="description" content="Senior software developer in Beirut building mobile apps, websites and business software: Flutter and Kotlin apps, ASP.NET, Angular and Laravel platforms, payments and real-time systems. Open to select projects." />
+    <title>Ali Abdelhadi · Senior Flutter &amp; Mobile App Developer</title>
+    <meta name="description" content="Senior developer in Beirut. Mobile apps built with Flutter and Kotlin, plus full-stack ASP.NET, Angular and Laravel systems with payments. See the shipped work." />
     <meta name="theme-color" content="#F5F5F3" />
     <link rel="icon" href="/favicon.ico" sizes="48x48" />
     <link rel="icon" href="/favicon.svg" type="image/svg+xml" />
@@ -33,6 +34,7 @@
     <meta name="twitter:card" content="summary_large_image" />
     <link rel="canonical" href="https://aliabedelhadi.com/" />
     <link rel="sitemap" type="application/xml" href="/sitemap.xml" />
+    <link rel="alternate" type="text/markdown" href="/llms.txt" title="LLM-readable summary" />
     <link rel="preconnect" href="https://fonts.googleapis.com" />
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
     <!-- Loaded without blocking first paint; text shows in the fallback font until Geist arrives. -->

@@ -1,6 +1,6 @@
 import { useRef } from "react";
 import { motion, useReducedMotion } from "motion/react";
-import type { Project } from "../data/catalog";
+import { srcSet640, type Project } from "../data/catalog";
 import { Reveal } from "./Reveal";
 import { Flow } from "./Flow";
 import { FanIn } from "./FanIn";
@@ -10,7 +10,7 @@ function Phone({ src, alt }: { src: string; alt: string }) {
   return (
     <figure className="phone">
       <div className="phone__body">
-        <img src={src} alt={alt} loading="lazy" decoding="async" width={640} height={1385} />
+        <img src={src} srcSet={srcSet640(src)} sizes="(max-width: 640px) 30vw, 170px" alt={alt} loading="lazy" decoding="async" width={640} height={1385} />
       </div>
     </figure>
   );
