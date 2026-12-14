@@ -59,7 +59,7 @@ export function Next() {
           <a href="/services/web-development">Web &amp; .NET development</a>
           <a href="/services/ai-automation">AI &amp; automation</a>
         </nav>
-        <p className="mono colophon">© {new Date().getFullYear()} Ali Abdelhadi · Senior software developer in Beirut, Lebanon</p>
+        <p className="mono colophon">© {new Date().getFullYear()} Ali Abdelhadi · Senior software developer in Beirut, Lebanon · <a href="/privacy">Privacy</a></p>
       </div>
     </section>
   );

@@ -10,6 +10,7 @@ import { Process } from "./components/Process";
 import { Stack } from "./components/Stack";
 import { About } from "./components/About";
 import { Next } from "./components/Next";
+import { Testimonials } from "./components/Testimonials";
 import { Reveal } from "./components/Reveal";
 import { WhatsApp } from "./components/WhatsApp";
 import { problems, FEATURED } from "./data/catalog";
@@ -38,6 +39,7 @@ export default function App() {
           <Process />
           <Stack />
           <About />
+          <Testimonials />
           <Next />
         </div>
       </main>

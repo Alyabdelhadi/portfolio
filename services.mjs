@@ -245,7 +245,7 @@ const page = (s) => {
     <h2>Other services</h2>
     <ul class="more">${others.map((o) => `<li><a href="/services/${o.slug}">${esc(o.name)}</a></li>`).join("")}</ul>
   </main>
-  <footer>© ${new Date().getFullYear()} Ali Abdelhadi · Freelance Software Developer · Beirut, Lebanon</footer>
+  <footer>© ${new Date().getFullYear()} Ali Abdelhadi · Freelance Software Developer · Beirut, Lebanon · <a href="/privacy">Privacy</a></footer>
 </div>
 </body>
 </html>
